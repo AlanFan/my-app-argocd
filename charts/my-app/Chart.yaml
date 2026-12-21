@@ -1,0 +1,6 @@
+apiVersion: v2
+name: my-app
+description: A Helm chart for the Red Hat UBI 9 sample workload.
+type: application
+version: 0.1.0
+appVersion: "9"
