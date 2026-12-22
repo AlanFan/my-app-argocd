@@ -2,7 +2,6 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: ubi9
-  namespace: default
   labels:
     app: ubi9
 spec:
